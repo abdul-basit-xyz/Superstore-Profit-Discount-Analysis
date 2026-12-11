@@ -52,3 +52,4 @@ To run the data cleaning script locally on your machine:
 * `data_cleaning.ipynb` — Complete Python script for data inspection, cleaning, and transformation.
 * `cleaned_superstore.csv` — Final processed dataset used for Tableau visualization.
 * `superstore_dashboard.pdf` — PDF export of the interactive Tableau dashboard.
+  
