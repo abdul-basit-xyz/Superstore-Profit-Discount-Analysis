@@ -35,11 +35,12 @@ To run the data cleaning script locally on your machine:
 
 ## 📈 Dashboard Build Instructions (Tableau Public)
 1. **Connect Data:** Opened Tableau Public and connected to `cleaned_superstore.csv` as a Text File.
-2. **Profit & Loss by Product (Bar Chart):** Placed `Sub-Category` on Rows and `Profit` on Columns, color-coded by Profit (Green) and Loss (Red).
-3. **Discount Impact Analysis (Bar Charts):** Created regional and category-level views using `Average Discount (%)` to highlight over-discounted segments.
-4. **Auto-Zoom City Profit Map:** Mapped `City` (set to United States), sized circles by `Sales`, colored by `Profit`, and unlocked the map pin for dynamic auto-zooming.
-5. **Gross Profit vs. Gross Loss (Pie Chart):** Used a calculated field `ABS([Profit])` grouped by `Profit_Status` to compare the true dollar magnitude of profit vs. loss.
-6. **Dashboard Assembly & Interactivity:** Combined all sheets onto a single dashboard canvas and enabled **Use as Filter** on key charts (`PnL by Product`, `Discount by Region`, and `Discount by Category`) for interactive cross-filtering.
+2. **Profit & Loss by Product (Bar Chart):** Placed `Sub-Category` on Rows and `Profit` on Columns, color-coded by Profit (Green) and Loss (Red) and added **Total Sales** to the tooltip.
+3. **City Profit Map:** Mapped US cities sized by `Sales` and colored by `Profit`, added **Avg. Discount (%)** to the tooltip, and entered manual coordinates for key ambiguous cities.
+4. **Gross Profit vs. Gross Loss (Pie Chart):** Used a calculated field `ABS([Profit])` grouped by `Profit_Status` to compare the true dollar magnitude of profit vs loss.
+5. **Discount by Region (Bar Chart):** Plotted average `Discount (%)` across regions, highlighting the **Central Region** as the highest.
+6. **Discount by Category (Bar Chart):** Plotted average `Discount (%)` across product categories to identify heavily discounted segments.
+7. **Dashboard Assembly & Interactivity:** Combined all sheets onto a single dashboard and enabled **Use as Filter** on all sheets for cross-chart drill-downs.
 
 ## 💡 Key Business Insights & Recommendations
 * **The Central Region & Binders Discount Trap:** The **Central Region** carries the highest average discount (~24%), creating severe red loss hotspots on the map (especially in Texas and Illinois).
